@@ -1,6 +1,7 @@
 <div align="center">
 
-# Halo, saya Ahmad 📒
+# Muhamad Afifudin Albar
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=2FBF8F&center=true&vCenter=true&width=520&lines=Mahasiswa+Sistem+Informasi+%E2%80%94+Semester+5;Web+Developer+%7C+Laravel+%26+Next.js;Pembuat+bot+Telegram+%26+otomasi;Sedang+mencari+kesempatan+magang" alt="Typing SVG"/>
 
